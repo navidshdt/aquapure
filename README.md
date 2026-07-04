@@ -11,7 +11,7 @@ This project presents **AQUA PURE / آکواپیور** as a clean, premium, heal
 
 ![AQUA PURE Landing Page Screenshot](./assets/images/preview.webp)
 
-**Live Demo:** [View Project](https://aquapure.vercel.app)
+**Live Demo:** [View Project](https://aquapure-zeta.vercel.app)
 
 ---
 
